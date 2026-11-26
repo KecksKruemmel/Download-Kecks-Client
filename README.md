@@ -1,6 +1,11 @@
 # 🍪 Kecks Client 
 
+[![Neueste Version](https://img.shields.io/github/v/release/KecksKruemmel/Download-Kecks-Client?style=flat&color=e0a458&label=Version)](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/KecksKruemmel/Download-Kecks-Client/total?style=flat&color=3fcf8e)](https://github.com/KecksKruemmel/Download-Kecks-Client/releases)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-4c8df6?style=flat)
 [![Discord](https://img.shields.io/badge/Discord-Support-e0a458?style=flat&logo=discord&logoColor=white)](https://discord.gg/bPB3p9ranD)
+
+### ⬇️ [Download KecksClient.exe](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe)
 
 🌍 **Choose your language / Wähle deine Sprache:**
 * [🇬🇧 English Documentation](#english)
@@ -22,10 +27,9 @@ This is a custom built, lightweight launcher designed to provide a seamless and 
 * **🚀 Fast & Clean:** Lightning fast startup times and a modern, user friendly interface.
 
 ### 📥 Download & Installation
-1. Go to the [Releases](../../releases/latest) page of this repository.
-2. Download the latest `.exe` setup file under "Assets".
-3. Run the installer to install the Kecks Client on your PC.
-4. Launch the game and enjoy!
+1. [Download `KecksClient.exe`](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe) directly, or pick a version on the [Releases](../../releases) page.
+2. Run the installer to install the Kecks Client on your PC.
+3. Launch the game and enjoy!
 
 ### ⚠️ Important Note Regarding Windows SmartScreen
 Because this is an independent, custom built application without a digital certificate, **Windows Defender SmartScreen** might flag the `.exe` as unrecognised. 
@@ -55,10 +59,9 @@ Dies ist ein speziell entwickelter, ressourcenschonender Launcher, der dir ein r
 * **🚀 Schnell & Übersichtlich:** Blitzschnelle Startzeiten und eine moderne, benutzerfreundliche Oberfläche.
 
 ### 📥 Download & Installation
-1. Gehe auf die [Releases](../../releases/latest) Seite in diesem Repository.
-2. Lade dir die neueste `.exe` Setup Datei unter "Assets" herunter.
-3. Führe die Datei aus, um den Kecks Client auf deinem PC zu installieren.
-4. Starte das Spiel und viel Spaß!
+1. [`KecksClient.exe` direkt herunterladen](https://github.com/KecksKruemmel/Download-Kecks-Client/releases/latest/download/KecksClient.exe) oder eine Version auf der [Releases](../../releases) Seite wählen.
+2. Führe die Datei aus, um den Kecks Client auf deinem PC zu installieren.
+3. Starte das Spiel und viel Spaß!
 
 ### ⚠️ Wichtiger Hinweis zu Windows SmartScreen
 Da es sich um eine unabhängige Software ohne teures digitales Zertifikat handelt, blockiert **Windows Defender SmartScreen** die `.exe` beim ersten Start oft mit einer blauen Warnung.

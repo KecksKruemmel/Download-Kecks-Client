@@ -1,5 +1,7 @@
 # 🍪 Kecks Client 
 
+[![Discord](https://img.shields.io/badge/Discord-Support-e0a458?style=flat&logo=discord&logoColor=white)](https://discord.gg/bPB3p9ranD)
+
 🌍 **Choose your language / Wähle deine Sprache:**
 * [🇬🇧 English Documentation](#english)
 * [🇩🇪 Deutsche Beschreibung](#deutsch)
@@ -33,6 +35,8 @@ Because this is an independent, custom built application without a digital certi
 * If you have any concerns, feel free to ask the team on our Discord server!
 
 ### 💬 Support
+**Kecks Support-Discord:** https://discord.gg/bPB3p9ranD – a forum for the Kecks Client, update notifications for new versions and private tickets.
+
 Found a bug or need help? Open a ticket on our official Discord server or check the **📥┊kecks_client** channel. Appeals and general support can be found at: https://discord.gg/VtqCTfrsAu
 
 ___
@@ -64,4 +68,6 @@ Da es sich um eine unabhängige Software ohne teures digitales Zertifikat handel
 * Bei Fragen oder Bedenken wende dich jederzeit an das Team auf unserem Discord Server.
 
 ### 💬 Support
+**Kecks Support-Discord:** https://discord.gg/bPB3p9ranD – Forum für den Kecks Client, Update-Benachrichtigungen zu neuen Versionen und private Tickets.
+
 Fehler gefunden oder du brauchst Hilfe? Öffne ein Ticket auf unserem offiziellen Discord Server oder schau in den Kanal **📥┊kecks_client**. Für Appeals und Support nutze diesen Link: https://discord.gg/VtqCTfrsAu
